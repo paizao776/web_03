@@ -1,1 +1,1 @@
-https://github.com/paizao776/web_033.git
+https://paizao776.github.io/web_03/
